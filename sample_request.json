@@ -1,0 +1,22 @@
+{
+  "owners": 4,
+  "year": 2005,
+  "region": "Ханты-Мансийский автономный округ - Югра",
+  "mileage": 215231,
+  "mark": "Toyota",
+  "model": "RAV4",
+  "complectation": null,
+  "steering_wheel": "LEFT",
+  "gear_type": "ALL_WHEEL_DRIVE",
+  "engine": "GASOLINE",
+  "transmission": "AUTOMATIC",
+  "power": 150,
+  "displacement": 1998.0,
+  "characteristics": "2.0 AT (150 л.с.) 4WD",
+  "color": "0000CC",
+  "body_type_type": "ALLROAD_5_DOORS",
+  "body_type_name": "Внедорожник 5 дв.",
+  "super_gen_name": "II (XA20) Рестайлинг",
+  "super_gen_year_from": 2003,
+  "super_gen_year_to": 2006.0
+}
