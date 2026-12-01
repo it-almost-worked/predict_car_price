@@ -5,6 +5,7 @@ from pathlib import Path
 import pandas as pd
 from catboost import CatBoostRegressor
 
+
 def main():
     parser = argparse.ArgumentParser(
         description='car price prediction from csv'
@@ -37,6 +38,8 @@ def main():
     df.to_csv(args.output, index=False)
 
     print(f"Сохранено {len(df)} предсказаний в {args.output}")
+
+
 
 if __name__ == '__main__':
     main()

@@ -6,6 +6,7 @@ from pathlib import Path
 import pandas as pd
 from catboost import CatBoostRegressor
 from fastapi import FastAPI
+from pydantic import BaseModel, Field
 
 
 def load_artifacts():
@@ -38,8 +39,6 @@ def health():
         "model_loaded": app.state.model is not None,
     }
 
-
-from pydantic import BaseModel, Field
 
 
 class carinput(BaseModel):
