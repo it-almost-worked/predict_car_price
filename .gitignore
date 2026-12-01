@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Tool caches
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Local data and generated files
+/cars.csv
+/dataset.csv
+/dataset.zip
+/cars_example.csv
+/predictions.csv
+/models/
+/catboost_info/
+
+# Local settings
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode/
+.idea/
